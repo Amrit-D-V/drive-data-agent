@@ -1,0 +1,25 @@
+# Secrets / OAuth
+.env
+credentials.json
+token.json
+
+# Local caches & generated data
+data/cache/
+data/chroma/
+data/charts/
+*.png
+!docs/*.png
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude Code local state
+.claude/
+CLAUDE.md

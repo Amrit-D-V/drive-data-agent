@@ -1,0 +1,26 @@
+# Google Drive
+google-auth-oauthlib==1.2.1
+google-auth-httplib2==0.2.0
+google-api-python-client==2.149.0
+
+# LLM (litellm gives OpenAI/Anthropic/Gemini/NVIDIA NIM/Ollama/... one interface)
+litellm==1.90.2
+
+# Data + charts
+pandas==2.2.3
+openpyxl==3.1.5
+matplotlib==3.9.2
+
+# Unstructured file parsing
+pdfplumber==0.11.4
+python-docx==1.1.2
+python-pptx==1.0.2
+pytesseract==0.3.13
+Pillow==11.0.0
+
+# Vector store + embeddings
+chromadb==0.5.20
+
+# UI
+streamlit==1.40.1
+python-dotenv==1.0.1
